@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-11-28",
+    "title": "Dozens Killed in Myanmar Military Strikes on Civilian Targets",
+    "slug": "2026-11-28/dozens-killed-in-myanmar-military-strikes-on-civilian-targets",
+    "review": {
+      "passes": 2,
+      "approved": true,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The draft doesn't specify a date for the events, making it unclear when these strikes occurred. Readers need this information for better context.",
+          "severity": "medium"
+        },
+        {
+          "path": "frontmatter.sources",
+          "message": "The draft lists only one source. For an event of this magnitude, multiple verifiable sources should be provided to enhance credibility.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The article includes a statement on the International Court of Justice (ICJ) ruling that is not entirely supported by the source provided. The ICJ's actual decision timeline and the context of the ruling are missing.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft contains potentially misleading wording implying ICJ involvement in a recent ruling. More precise language is needed to avoid confusion.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The number of casualties mentioned in the draft aligns with the source, but further details on any potential changes or official responses are not covered.",
+          "severity": "low"
+        },
+        {
+          "path": [
+            "body",
+            "Details of the Strikes"
+          ],
+          "message": "Ensure dates and sequence of events match the source accurately.",
+          "severity": "low"
+        },
+        {
+          "path": [
+            "body",
+            "Context and Background"
+          ],
+          "message": "Clarify ICJ's 2026 ruling since it is distinct from the general idea of charges being levied against Myanmar.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-11-27",
     "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
     "slug": "2026-11-27/weary-of-war-but-with-no-sign-of-backing-down-kyiv-faces-another-punishing-winter",
