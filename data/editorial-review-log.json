@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "Ex-President Duterte Pleads Not Guilty as Crimes Against Humanity Trial Approaches",
+    "slug": "2026-12-01/ex-president-duterte-pleads-not-guilty-as-crimes-against-humanity-trial-approaches",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The claim that Duterte is the first Asian leader to be tried by the ICC needs verification and additional sources.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Details on the defense's argument are limited to the assertion of tough-talking rhetoric, missing broader legal context or counterarguments.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article mentions 49 incidents resulting in 76 murders and does not fully align with the 30,000 killings estimated by human rights organizations, requiring clarity on scope and scale.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article lacks citation diversity; information is drawn solely from a single BBC News source, risking narrow perspective.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft mentions that Duterte's trial has commenced at the ICC, indicating the trial is already in progress. The lead section should specify that the trial 'is scheduled to commence' to align with the timeline provided in the sources.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft claims the trial addresses allegations stemming from 2011, preceding Duterte's presidency that started in 2016. This needs clarification since the alleged incidents during the anti-drug campaign occurred within his presidency's time frame.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft states that Duterte is charged with three counts of murder and attempted murder based on 49 incidents resulting in 76 murders and two attempted murders. However, the source indicates three counts of murder and attempted murder are related to those incidents primarily during his presidency.",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "The draft mentions video evidence of Duterte admitting to involvement in the killings, but lacks clarity. The defense's claim of rhetoric should specify it’s in response to these exact statements.",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "It inaccurately references 'Operation Double Barrel' as the campaign's formal title when it’s a component of the broader anti-drug policies. This distinction is important.",
+          "severity": "medium"
+        },
+        {
+          "path": "frontmatter.sources",
+          "message": "Only one valid source is provided, offering a singular perspective. A variety of sources should be used for such a significant topic.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-11-29",
     "title": "Taipei Mayoral Election: KMT's Chiang Wan-an Wins Amidst Political Tensions",
     "slug": "2026-11-29/taipei-mayoral-election-kmts-chiang-wan-an-wins-amidst-political-tensions",
