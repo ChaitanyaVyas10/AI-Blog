@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "UN Report Suggests Potential War Crimes by Israel and Hezbollah in Lebanon",
+    "slug": "2026-12-02/un-report-suggests-potential-war-crimes-by-israel-and-hezbollah-in-lebanon",
+    "review": {
+      "passes": 2,
+      "approved": true,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The draft incorrectly identifies Hamas instead of Hezbollah as the Lebanese movement involved in the conflict.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The draft states the conflict began in March 2026. The research confirms this date, but provides no detail on events leading up to the conflict.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The phrase 'terrorism pays' is attributed to Israel without clear context or direct quotation in the research.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft suggests precise legal consequences are pending, which might be misleading as the outcomes of such reports are typically uncertain and slow.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article provides statistics that are not sufficiently distinguished between the different groups of casualties. Clarified the statistics on casualties to improve understanding.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article lacks specific quotes or direct references from the UN report. Added more specific language and context where possible, based on available research.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-01",
     "title": "Ex-President Duterte Pleads Not Guilty as Crimes Against Humanity Trial Approaches",
     "slug": "2026-12-01/ex-president-duterte-pleads-not-guilty-as-crimes-against-humanity-trial-approaches",
