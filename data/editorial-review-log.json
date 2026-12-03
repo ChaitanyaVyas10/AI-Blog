@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Record-breaking El Niño Intensifies Global Temperature Rise",
+    "slug": "2026-12-03/record-breaking-el-nino-intensifies-global-temperature-rise",
+    "review": {
+      "passes": 1,
+      "approved": true,
+      "notes": [
+        {
+          "path": "body",
+          "message": "More context is needed on what El Niño is and how it affects global climate.",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "There is an overconfident claim about November's temperatures that should be supported by more context or revised.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-02",
     "title": "UN Report Suggests Potential War Crimes by Israel and Hezbollah in Lebanon",
     "slug": "2026-12-02/un-report-suggests-potential-war-crimes-by-israel-and-hezbollah-in-lebanon",
