@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Examining the Recent Explosion at Russia's Nuclear Centre in Sarov",
+    "slug": "2026-12-04/examining-the-recent-explosion-at-russias-nuclear-centre-in-sarov",
+    "review": {
+      "passes": 2,
+      "approved": true,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The article incorrectly uses the future date of December 2026, making the event seem speculative or fictional when it should be anchored in present or past context.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The article lacks specific details on the geopolitical tensions mentioned, reducing context regarding why the region is considered volatile.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement 'despite initial concerns, officials assured the public' overemphasizes official narratives without adequate scrutiny or context regarding why those concerns might have been legitimate.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The potential gap in information about the cause of the explosion is mentioned but not explored with specific examples or potential technical explanations.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement about IAEA's characterization lacks citation or detail about what specific information was received beyond the industrial safety aspect.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Sources section is inadequately referenced in the article, reducing transparency and robustness of the claims made.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.Overview of the Incident",
+          "message": "The opening section accurately introduces the incident and the official stance on the threat level.",
+          "severity": "low"
+        },
+        {
+          "path": "body.Contextual Background",
+          "message": "The context section correctly describes the strategic importance of the VNIIEF location without unsupported claims or missing context.",
+          "severity": "low"
+        },
+        {
+          "path": "body.Analysis of Official Statements and Claims",
+          "message": "The analysis appropriately highlights the official statements and need for further transparency, aligned with cited sources.",
+          "severity": "low"
+        },
+        {
+          "path": "body.Reactions and Responses",
+          "message": "The reactions section correctly depicts the responses by the IAEA and officials without misrepresenting the situation.",
+          "severity": "low"
+        },
+        {
+          "path": "body.Unresolved Questions",
+          "message": "The conclusion calling for more clarity and technical analysis is reasonable and consistent with the research.",
+          "severity": "low"
+        },
+        {
+          "path": "body.Conclusion",
+          "message": "The conclusion reinforces the importance of transparent investigations, matching the article's theme.",
+          "severity": "low"
+        },
+        {
+          "path": "frontmatter.sources",
+          "message": "The sources section omits adding the links included in the body narrative, which are valid and relevant.",
+          "severity": "low"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-03",
     "title": "Record-breaking El Niño Intensifies Global Temperature Rise",
     "slug": "2026-12-03/record-breaking-el-nino-intensifies-global-temperature-rise",
