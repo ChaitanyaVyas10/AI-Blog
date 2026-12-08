@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "Eisenkot's Coalition Efforts Could Reshape Israeli Politics",
+    "slug": "2026-12-08/eisenkots-coalition-efforts-could-reshape-israeli-politics",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "body",
+          "message": "Incorrect assertion that Eisenkot is the current opposition leader. The research does not confirm this role for Eisenkot, although he is mentioned in coalition talks.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The specific date for the vote of confidence is stated without sourcing. The research package states the vote must be held by 14 December, but the article suggests a specific date without additional context.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim regarding Eisenkot preventing a US-Israel attack on Iran lacks verification and is based on a disputed claim. It should be presented with more contextual caution.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The term 'Change Bloc' is not mentioned in the research package. It requires confirmation from reliable sources.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim that Eisenkot must hold a vote of confidence by December 14, 2026, lacks explicit support from the research package.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement that Eisenkot's supporters reportedly control 47 seats should clarify it's the Change Bloc.",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "No evidence in the research package for the claim that Likud labeled Eisenkot's government as potentially aligning with adversarial entities.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article does not provide sufficient context around the potential policies and leadership style differences between Eisenkot and Netanyahu.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-06",
     "title": "Hamas military chief killed in overnight Gaza strike",
     "slug": "2026-12-06/hamas-military-chief-killed-in-overnight-gaza-strike",
