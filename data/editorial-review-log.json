@@ -1,5 +1,97 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "slug": "2026-12-10/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "frontmatter.description",
+          "message": "The description suggests the withdrawal of troops as a certain outcome of a government shutdown, which is not supported by the evidence. It should be framed as a potential scenario.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article inaccurately attributes the directive to 'US Defense Secretary Pete Hegseth'. There is no reference to Pete Hegseth being in this position in valid sources. The correct date and official should be verified.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The draft includes speculative consequences without proper attribution or evidence regarding 'significant impact on military operations in Europe' and 'erosion of confidence among European allies'.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article fails to clarify the tentative nature of scenarios discussed due to the lack of an actual government shutdown occurring or being confirmed at the time.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Claims regarding President Trump's actions and statements should be substantiated with verified sources and precise context, as they have significant implications.",
+          "severity": "medium"
+        },
+        {
+          "path": [
+            "body",
+            "speculate on plans"
+          ],
+          "message": "The word 'speculate' suggests uncertainty, but the research provides specific details about directives and plans from US defense officials.",
+          "severity": "medium"
+        },
+        {
+          "path": [
+            "body",
+            "reportedly drafted into a directive"
+          ],
+          "message": "The directive was not just reportedly drafted; it was indeed drafted according to the research.",
+          "severity": "low"
+        },
+        {
+          "path": [
+            "body",
+            "speculation about whether the approximately 80,000 to 100,000 US troops"
+          ],
+          "message": "This statement should be more definitive. The research confirms that plans involve these troop numbers.",
+          "severity": "medium"
+        },
+        {
+          "path": [
+            "body",
+            "might halt American military support to Ukraine"
+          ],
+          "message": "The directive says support 'would halt', not 'might halt'. There is higher certainty implied by the source.",
+          "severity": "medium"
+        },
+        {
+          "path": [
+            "body",
+            "President Trump has conveyed interest"
+          ],
+          "message": "This could be stated more strongly as the Trump administration actively argues for reduction based on research.",
+          "severity": "medium"
+        },
+        {
+          "path": [
+            "body",
+            "question the US's commitments to NATO"
+          ],
+          "message": "This requires more specific context. While disruptions might question commitments, details on how current agreements might be affected are needed.",
+          "severity": "high"
+        },
+        {
+          "path": [
+            "body",
+            "concerns among European allies"
+          ],
+          "message": "More specificity needed on what these concerns are and how NATO agreements might be impacted, according to research.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-08",
     "title": "Eisenkot's Coalition Efforts Could Reshape Israeli Politics",
     "slug": "2026-12-08/eisenkots-coalition-efforts-could-reshape-israeli-politics",
