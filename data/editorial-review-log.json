@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Alleged Ukrainian Strike on Russian City of Taganrog Raises Tensions",
+    "slug": "2026-12-11/alleged-ukrainian-strike-on-russian-city-of-taganrog-raises-tensions",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "frontmatter.title",
+          "message": "The title needs to reflect a more balanced view, considering the claims from both sides have not been independently verified.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim of 14 deaths and 9 missing individuals should be corroborated with additional reputable sources to ensure accuracy.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement regarding the highest civilian death toll since 2022 in Ukraine lacks specific sourcing in the article and should be substantiated.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The report on significant civilian damages, including a college, is currently unverified by the BBC or other independent sources.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The claim of previous strikes with specific casualty figures should be cross-verified with cited sources for accuracy.",
+          "severity": "medium"
+        },
+        {
+          "path": "body[2]",
+          "message": "The draft claims that the Ukrainian military stated they targeted the Altant-Aero plant, but this could not be independently verified. This should be made clear.",
+          "severity": "medium"
+        },
+        {
+          "path": "body[3]",
+          "message": "References to civilian damage by Russian authorities are presented without an independent source confirming these claims; this should be highlighted.",
+          "severity": "medium"
+        },
+        {
+          "path": "body[5]",
+          "message": "The claim regarding civilian death tolls in Ukraine for 2026 needs to explicitly mention the source and context, as the specific reports are not cited directly in the article.",
+          "severity": "medium"
+        },
+        {
+          "path": "body[9]",
+          "message": "The conclusion lacks a summary of the need for independent verification and clearer humanitarian context, which is a significant aspect of the article.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-10",
     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
     "slug": "2026-12-10/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down",
