@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "South Africa's Landmark Court Ruling Redefines Consent in Rape Cases",
+    "slug": "2026-12-16/south-africas-landmark-court-ruling-redefines-consent-in-rape-cases",
+    "review": {
+      "passes": 2,
+      "approved": true,
+      "notes": [
+        {
+          "path": "frontmatter.description",
+          "message": "The description should indicate the scope and limitations of the court ruling. It should clarify that the ruling specifically addresses the unconstitutional nature of parts of the Sexual Offences Act related to presumed consent.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement, 'In a historic decision that could reshape legal interpretations of sexual consent in South Africa,' is too broad without specifying the ruling's impact. The phrase 'reshape legal interpretations' should be revised to indicate the specific focus on closing the loophole regarding presumed consent.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft mentions 'nearly 10,000 rape cases' reported; the original research reports 'close to 10,000,' which is slightly less confident and more accurate phrasing.",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "The statement that the ruling 'could lead to more successful prosecutions and potentially improve conviction rates' introduces speculation without evidence from the research.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The inclusion of 'alarmingly, more than 4,300 of the victims were children under 18' requires a more neutral tone, focusing on the statistics to inform rather than alarm.",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "The phrase 'South African government has designated gender-based violence and femicide as a national disaster' should specify when this was declared to provide context.",
+          "severity": "low"
+        },
+        {
+          "path": "body.Context of Violence",
+          "message": "The draft inaccurately includes events beyond the current timeline, referencing statistics dated 2026 which cannot be verified as the research data only goes up to December 2026. This should be revised to reflect the actual timeline mentioned in research, specifically mentioning only the verified period from July to September 2026.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-15",
     "title": "US signs trade deals with Vietnam and India at G20",
     "slug": "2026-12-15/us-signs-trade-deals-with-vietnam-and-india-at-g20",
