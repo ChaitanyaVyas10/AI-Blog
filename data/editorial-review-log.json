@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "First Payouts from UN Climate Fund Signal New Phase in Climate Finance",
+    "slug": "2026-12-17/first-payouts-from-un-climate-fund-signal-new-phase-in-climate-finance",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The draft incorrectly describes the current total funds available as $350 million. The accurate available funds to disburse are $84 million.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The phrase 'extreme weather events and sea-level rise' might imply these fund efforts will directly mitigate climate change effects, when they are for loss and damage due to climate change.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The 'Hurricane Melissa' mentioned for Jamaica's funding allocation appears to be hypothetical or incorrect and not substantiated by the research package.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "There is no substantiated mention of 70% of the funding being allocated to small island nations and least-developed countries within the research package. This might misrepresent the distribution strategy.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "There is no confirmation about the amount Jamaica is receiving specifically for a named hurricane. Only the total allocation is confirmed.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article states that the fund's disbursements are the 'first-ever' without clarifying that they are the first from this specific fund, FRLD, established in 2022.",
+          "severity": "low"
+        },
+        {
+          "path": "body.Funding Distribution",
+          "message": "The draft mentions a '2024 flood' in Armenia, but there is no evidence or mention of this specific event in the source material.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.Criticisms and Challenges",
+          "message": "Statement on criticism due to slow disbursement needs support from the research data, which mentions criticism generally but doesn't provide detailed instances.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The mention of Jamaica receiving funds should specify the connection to Hurricane Melissa, as this adds important context provided by the research.",
+          "severity": "low"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-16",
     "title": "South Africa's Landmark Court Ruling Redefines Consent in Rape Cases",
     "slug": "2026-12-16/south-africas-landmark-court-ruling-redefines-consent-in-rape-cases",
