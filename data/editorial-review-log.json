@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Ukraine Strikes Crimean Bridge: A New Escalation in Geopolitical Tensions",
+    "slug": "2026-12-18/ukraine-strikes-crimean-bridge-a-new-escalation-in-geopolitical-tensions",
+    "review": {
+      "passes": 2,
+      "approved": true,
+      "notes": [
+        {
+          "path": "frontmatter.sources",
+          "message": "The source URL provided in the draft does not lead to a valid webpage. It may have been altered or is incorrect.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The timeline mentions events up to 2026, but the current date context is unclear, which can confuse readers.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Language around Ukrainian authorities' silence is slightly misleading. They might not remain entirely silent but choose to provide limited comments based on strategy.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.Impact and Responses",
+          "message": "The statement \"Russian Deputy Prime Minister Marat Khusnullin has claimed the attack caused 'no critical damage'\" is presented without noting that this claim is disputed and that the extent of the damage is unclear, according to the research package.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.Diverging Perspectives",
+          "message": "The article should mention Ukraine's silence on the operation as a significant aspect, as highlighted in the research that Ukrainian officials have not confirmed details about the attack.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-17",
     "title": "First Payouts from UN Climate Fund Signal New Phase in Climate Finance",
     "slug": "2026-12-17/first-payouts-from-un-climate-fund-signal-new-phase-in-climate-finance",
