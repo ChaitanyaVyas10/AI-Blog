@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "slug": "2026-12-19/romania-accuses-russia-of-attacking-three-cargo-ships-in-nato-countrys-waters",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The claim that President Nicușor Dan expressed 'absolute certainty' regarding the origin of the drones lacks direct support in the provided source. It's an extrapolation beyond the available evidence.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement '18 cargo ships have reportedly been struck... with the latest incident resulting in the Turkish captain... missing' needs clearer attribution to the source or additional context to validate its accuracy.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The comparative analysis with the Strait of Hormuz is not supported by the research package and seems speculative without proper sourcing.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The statement about Romania accusing Russia of launching drone attacks on three cargo ships lacks specificity about the nature of evidence supporting this claim.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The passage regarding 'dozens of sailors have been killed' lacks specificity and does not provide any cited evidence for this claim, creating confusion about its context.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The article lacks sufficient context on why the Black Sea is a critical shipping route and the strategic importance of Romania within NATO.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim that incidents occurred over the past ten weeks could be more detailed, notably stating the quantity of attacks reported within this timeframe if known.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-18",
     "title": "Ukraine Strikes Crimean Bridge: A New Escalation in Geopolitical Tensions",
     "slug": "2026-12-18/ukraine-strikes-crimean-bridge-a-new-escalation-in-geopolitical-tensions",
