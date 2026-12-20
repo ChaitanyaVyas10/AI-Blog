@@ -1,5 +1,36 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Hezbollah Supporters Lead Massive Protest Amidst Rising Tensions in Lebanon",
+    "slug": "2026-12-20/hezbollah-supporters-lead-massive-protest-amidst-rising-tensions-in-lebanon",
+    "review": {
+      "passes": 1,
+      "approved": true,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The statement about the 'U.S.-brokered deal' requires clarification regarding its specifics and confirmation.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The Lebanese administration under President Joseph Aoun is mischaracterized. Clarify that the Lebanese President during the protest mentioned is Michel Aoun, not Joseph Aoun.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The article needs a proper citation or clarification for the claim about Naim Qassem calling for the expulsion of the U.S. Ambassador.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Ensure the source provided in the article supports the information contained in the draft, particularly about the protest's scale and the reported casualties.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-19",
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "slug": "2026-12-19/romania-accuses-russia-of-attacking-three-cargo-ships-in-nato-countrys-waters",
