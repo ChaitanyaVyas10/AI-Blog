@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Escalating Tensions: China's Response to US AI Chip Export Restrictions",
+    "slug": "2026-12-21/escalating-tensions-chinas-response-to-us-ai-chip-export-restrictions",
+    "review": {
+      "passes": 2,
+      "approved": true,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The allegation of Jensen Huang's involvement in a scandal with a businesswoman suspected of being a Chinese spy lacks verified evidence. This detail is excessively speculative without further supporting sources.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The draft mentions China's countermeasures might include bans on rare earth exports. This is speculative without current specific statements from China about such measures related to new US laws.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim that the US legislation was passed unanimously in the Senate needs clarification. Details regarding the voting process should be clearly stated to avoid confusion.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement 'Supporters of this legislation, like Republican Senator Jim Banks, describe it as \"the strongest package of export controls of all time.\"' needs to clearly attribute the quote directly to Jim Banks from the source, as it might not reflect a consensus view.",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "The claim about the Senate approval and the upcoming House vote should specify the exact status: that the Senate has unanimously passed the bill and the House is set to vote soon.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Lack of specific detail on China's potential countermeasures might cause uncertainty. Use specific examples from past actions mentioned in the source to provide context.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-20",
     "title": "Hezbollah Supporters Lead Massive Protest Amidst Rising Tensions in Lebanon",
     "slug": "2026-12-20/hezbollah-supporters-lead-massive-protest-amidst-rising-tensions-in-lebanon",
