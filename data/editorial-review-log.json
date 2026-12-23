@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Civilian Casualties Rise as Russia Launches Strikes in Ukraine Before Christmas Ceasefire",
+    "slug": "2026-12-23/civilian-casualties-rise-as-russia-launches-strikes-in-ukraine-before-christmas-ceasefire",
+    "review": {
+      "passes": 1,
+      "approved": true,
+      "notes": [
+        {
+          "path": "body.overview",
+          "message": "Ensure the 2026 date is correct, as it may have been a typographical error.",
+          "severity": "low"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-22",
     "title": "Serbia Blast Raises International Tensions Amid Russian Denials",
     "slug": "2026-12-22/serbia-blast-raises-international-tensions-amid-russian-denials",
