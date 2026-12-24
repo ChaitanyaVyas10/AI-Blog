@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "Suicide Bombing at Pakistani Funeral Leaves 19 Dead",
+    "slug": "2026-12-24/suicide-bombing-at-pakistani-funeral-leaves-19-dead",
+    "review": {
+      "passes": 1,
+      "approved": true,
+      "notes": [
+        {
+          "path": [
+            "body"
+          ],
+          "message": "The draft references Pakistan's President Asif Ali Zardari, but he is not currently the President.",
+          "severity": "high"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-23",
     "title": "Civilian Casualties Rise as Russia Launches Strikes in Ukraine Before Christmas Ceasefire",
     "slug": "2026-12-23/civilian-casualties-rise-as-russia-launches-strikes-in-ukraine-before-christmas-ceasefire",
