@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+    "slug": "2026-12-27/funeral-taking-place-for-hezbollah-commander-killed-in-israeli-strike",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "frontmatter.description",
+          "message": "The description claims Bilal Abu Issa's assassination was by the Israeli military without clear evidence in the provided sources.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim that Israeli Prime Minister Gadi Eisenkot oversaw the operation is not explicitly supported by the provided source.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft gives undue certainty to Iran's potential reaction, which remains unknown according to the research package.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article should clarify the timeline of hostilities starting in October 2023 for better context.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "There is a lack of clarity about the ceasefire details and Hezbollah's rejection in the broader implications section.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Incorrect information about the timing of Eisenkot's appointment and incorrect dates for the ceasefire.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "Unexplained sources for some statisitics and lack of multiple references for major events.",
+          "severity": "medium"
+        },
+        {
+          "path": "frontmatter",
+          "message": "The description and tags could be more specific and informative to highlight key aspects mentioned in the article.",
+          "severity": "low"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-26",
     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
     "slug": "2026-12-26/finland-accuses-russia-of-new-airspace-violation-days-after-shooting-down-suspected-missile",
