@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Ukraine's Milestone Missile Strike: A Shifting Defense Paradigm?",
+    "slug": "2026-12-28/ukraines-milestone-missile-strike-a-shifting-defense-paradigm",
+    "review": {
+      "passes": 2,
+      "approved": true,
+      "notes": [
+        {
+          "path": "frontmatter.description",
+          "message": "The description states that Ukraine's use of domestically produced missiles marks a potential shift in defense strategy, which is not explicitly supported by the source material.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article overly emphasizes the success of domestic missile production without addressing limitations noted in the research, such as Ukraine's industrial capacity constraints.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article attributes statements to individuals not mentioned in the available sources, such as Governor Egor Kovalchuk discussing injuries and damages.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The information about the specific missiles used (FP-5, Neptune, Sapsan, FP-7) appears correctly referenced, but operational details about the strike’s impact are speculative.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft mentions a 'first in a series of three US-brokered ceasefires' but fails to clarify that additional ceasefires were upcoming (as per research).",
+          "severity": "low"
+        },
+        {
+          "path": "body",
+          "message": "The article claims a large volume of Russian attacks without adequately stressing Ukraine's perspective and the verified data on these attacks from the source material.",
+          "severity": "medium"
+        },
+        {
+          "path": [
+            "body"
+          ],
+          "message": "The article correctly mentions the use of domestically produced missiles by Ukraine, however, it presents the information with a balanced view without overemphasis on Ukraine's capabilities.",
+          "severity": "low"
+        },
+        {
+          "path": [
+            "body"
+          ],
+          "message": "There are general claims about the strategic importance of the strike without any exaggerated or unsupported assertions, maintaining a balanced narrative.",
+          "severity": "low"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-27",
     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
     "slug": "2026-12-27/funeral-taking-place-for-hezbollah-commander-killed-in-israeli-strike",
