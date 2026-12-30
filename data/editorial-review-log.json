@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Assessing the Fragile Truce in Ukraine: A Second 48-Hour Ceasefire Takes Effect",
+    "slug": "2026-12-30/assessing-the-fragile-truce-in-ukraine-a-second-48-hour-ceasefire-takes-effect",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The claim about US President Donald Trump's statement and the subsequent Ukrainian President Zelensky's rejection lacks direct sourcing or evident context in the cited BBC article, which is the only referenced source.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The article suggests an organized prisoner swap but doesn't specify the details of the exchange, which might not be fully captured accurately from the single cited source.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article implies the skepticism of Ukrainians using named individuals, but does not provide a clear attribution or citation from the referenced research source.",
+          "severity": "medium"
+        },
+        {
+          "path": "frontmatter.sources",
+          "message": "There is only a single source cited, which may not comprehensively cover the scope of claims made in the draft.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.recentViolence",
+          "message": "The statement about 'deadly strikes from both sides' should include specific numbers or events to substantiate the claim, as found in the research package. Only the Ukrainian drone strike in Russia is described in detail.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.prisonerSwap",
+          "message": "The claim about the prisoner swap needing context from the research package should mention the actual numbers involved to provide specific and substantiated information.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.survey",
+          "message": "The statement about the survey indicating 80% skepticism misses context about the changes in opinion over time from the research. It should reflect the 9% rise since March 2026, found in the research.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.disputedNarratives",
+          "message": "The statement about diverging views should include an example from the research package to clarify the specific international claims and Ukrainian responses.",
+          "severity": "medium"
+        },
+        {
+          "path": "body.distrust",
+          "message": "Mention specific statements from Ukrainians as found in the research, for example, Myroslava Terychna and Fedir Dovhopol's expressions of doubt.",
+          "severity": "low"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-29",
     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
     "slug": "2026-12-29/democrats-push-war-powers-measure-after-trumps-strikes-on-cuba",
