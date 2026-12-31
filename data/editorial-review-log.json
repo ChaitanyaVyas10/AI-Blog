@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "slug": "2026-12-31/iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "body",
+          "message": "The draft confusingly mentions U.S. President Donald Trump in a future context, suggesting he is currently president, but the timeline should reflect the current year accurately (2023+ in reality settings).",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Claim regarding the death of Iran's Supreme Leader lacks a valid source and context from the provided BBC News article.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "The statement about 156 civilian casualties specifically involving a U.S. missile strike is not clearly supported by the BBC News article details and lacks evidentiary backing.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "Title and some narrative elements might incorrectly frame the current geopolitical status and the involved actors' roles given the actual recent global political realities.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The article lacks proper context regarding the current state of US-Iran relations and does not sufficiently justify why the US is reconsidering its military strategy now.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement 'Iran has reiterated its readiness to respond' needs attribution or citation to provide clarity and veracity.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "There is an overemphasis on military discussions without balancing with diplomatic avenues that might be ongoing or considered.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The timeline included fictional future dates and events that appear speculative or invented, like 'February 2026' and 'June 2026'.",
+          "severity": "high"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-30",
     "title": "Assessing the Fragile Truce in Ukraine: A Second 48-Hour Ceasefire Takes Effect",
     "slug": "2026-12-30/assessing-the-fragile-truce-in-ukraine-a-second-48-hour-ceasefire-takes-effect",
