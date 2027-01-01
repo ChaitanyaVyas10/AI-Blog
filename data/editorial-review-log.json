@@ -1,5 +1,66 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "slug": "2027-01-01/israeli-attacks-kill-18-palestinians-in-gaza-medics-and-witnesses-say",
+    "review": {
+      "passes": 2,
+      "approved": false,
+      "notes": [
+        {
+          "path": "frontmatter.title",
+          "message": "The title may lead readers to believe that the Israeli attacks marked the start of the conflict, which lacks context. This could be misleading.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Statement about Prime Minister Gadi Eisenkot taking office lacks context and support. Specific information about policies directly leading to increased military actions should be detailed or clarified.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim about the number of people killed by the Israeli military over time is unsourced in the body of the article. It should be specified if it is taken from the research package.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The body lacks sufficient background and context regarding the broader conflict in Gaza and past events leading up to the current situation.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "Potentially overstating 'international community urging an increase in humanitarian aid' without citing specific organizations or nations making these calls.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The statement about the number of displaced people living in makeshift shelters needs to match the specific statistics or source from the research package or other reliable sources.",
+          "severity": "low"
+        },
+        {
+          "path": "body.title",
+          "message": "The title 'Escalating Violence in Gaza: The Human and Political Toll' implies coverage of both human and political aspects, but the article lacks detailed political analysis and broader context regarding international perspectives.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The draft mentions 75,000 Palestinian deaths attributed to the Israeli military in Gaza, which is an incorrect statistic according to the research provided.",
+          "severity": "high"
+        },
+        {
+          "path": "body",
+          "message": "Lacks coverage of the timeline and events that led to the current situation, particularly the important background of the 2023 Hamas attack on Israel.",
+          "severity": "medium"
+        },
+        {
+          "path": "body",
+          "message": "The claim that the Israeli military operations are tied to Prime Minister Gadi Eisenkot's agenda needs citation or evidence beyond just saying it is part of a military agenda. Consider adding more context or quotations.",
+          "severity": "medium"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-31",
     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
     "slug": "2026-12-31/iran-warns-it-is-locked-and-loaded-as-trump-reportedly-weighs-major-us-strikes",
